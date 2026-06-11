@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #F3F4F8;
+    color: #1F2937;
+    overflow-x: hidden;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer utilities {
+  /* Premium SaaS Card Style */
+  .glass-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E7EB;
+    box-shadow: 0 4px 18px 0 rgba(0, 0, 0, 0.03), 0 1px 3px 0 rgba(0, 0, 0, 0.02);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .glass-card:hover {
+    border-color: rgba(79, 110, 247, 0.3);
+    box-shadow: 0 8px 24px 0 rgba(79, 110, 247, 0.06);
+  }
+
+  /* SaaS Input Fields */
+  .glass-input {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E7EB;
+    color: #1F2937;
+    transition: all 0.2s ease-in-out;
+  }
+
+  .glass-input:focus {
+    border-color: #4F6EF7;
+    background-color: #FFFFFF;
+    box-shadow: 0 0 0 3px rgba(79, 110, 247, 0.12);
+    outline: none;
+  }
+
+  /* Premium Glowing Effects - Blue themed */
+  .glow-green {
+    box-shadow: 0 0 20px rgba(79, 110, 247, 0.1);
+  }
+  
+  .glow-green-lg {
+    box-shadow: 0 0 40px rgba(79, 110, 247, 0.15);
+  }
+
+  .glow-text-green {
+    color: #4F6EF7;
+    text-shadow: 0 0 8px rgba(79, 110, 247, 0.2);
+  }
+
+  /* Custom Circular Progress Tracker */
+  .circle-bg {
+    fill: none;
+    stroke: #ECEEF5;
+  }
+
+  .circle-progress {
+    fill: none;
+    stroke-linecap: round;
+    transition: stroke-dashoffset 0.8s ease-in-out;
+  }
+}
+
+/* Custom Scrollbar for SaaS Theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F3F4F8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(79, 110, 247, 0.15);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(79, 110, 247, 0.35);
+}
+
